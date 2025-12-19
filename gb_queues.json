@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "day": "Friday",
+    "time": "1PM EST",
+    "created_by": {
+      "id": 817402485794799656,
+      "name": "matang.",
+      "mention": "<@817402485794799656>"
+    },
+    "created_at": "2025-12-12T17:55:39.708899",
+    "max_players": 24,
+    "players": [
+      {
+        "id": 817402485794799656,
+        "name": "matang.",
+        "mention": "<@817402485794799656>"
+      }
+    ],
+    "status": "open",
+    "notification_message_id": 1449036975687340052,
+    "display_message_id": 1449036977755132095
+  },
+  {
+    "id": 2,
+    "day": "Sunday",
+    "time": "1PM EST",
+    "created_by": {
+      "id": 817402485794799656,
+      "name": "matang.",
+      "mention": "<@817402485794799656>"
+    },
+    "created_at": "2025-12-12T17:55:51.307967",
+    "max_players": 24,
+    "players": [
+      {
+        "id": 817402485794799656,
+        "name": "matang.",
+        "mention": "<@817402485794799656>"
+      }
+    ],
+    "status": "open",
+    "notification_message_id": 1449037024572084387,
+    "display_message_id": 1449037027038204154
+  },
+  {
+    "id": 3,
+    "day": "Monday",
+    "time": "1PM EST",
+    "created_by": {
+      "id": 817402485794799656,
+      "name": "matang.",
+      "mention": "<@817402485794799656>"
+    },
+    "created_at": "2025-12-12T17:57:14.730679",
+    "max_players": 24,
+    "players": [
+      {
+        "id": 817402485794799656,
+        "name": "matang.",
+        "mention": "<@817402485794799656>"
+      }
+    ],
+    "status": "open",
+    "notification_message_id": 1449037374398136392,
+    "display_message_id": 1449037376633700446
+  },
+  {
+    "id": 4,
+    "day": "Tuesday",
+    "time": "1PM EST",
+    "created_by": {
+      "id": 817402485794799656,
+      "name": "matang.",
+      "mention": "<@817402485794799656>"
+    },
+    "created_at": "2025-12-12T17:57:19.292628",
+    "max_players": 24,
+    "players": [
+      {
+        "id": 817402485794799656,
+        "name": "matang.",
+        "mention": "<@817402485794799656>"
+      }
+    ],
+    "status": "open",
+    "notification_message_id": 1449037393234628771,
+    "display_message_id": 1449037394656362558
+  },
+  {
+    "id": 5,
+    "day": "Wednesday",
+    "time": "1PM EST",
+    "created_by": {
+      "id": 817402485794799656,
+      "name": "matang.",
+      "mention": "<@817402485794799656>"
+    },
+    "created_at": "2025-12-12T17:57:23.574950",
+    "max_players": 24,
+    "players": [
+      {
+        "id": 817402485794799656,
+        "name": "matang.",
+        "mention": "<@817402485794799656>"
+      }
+    ],
+    "status": "open",
+    "notification_message_id": 1449037411236446312,
+    "display_message_id": 1449037413614616656
+  },
+  {
+    "id": 6,
+    "day": "Thursday",
+    "time": "1PM EST",
+    "created_by": {
+      "id": 817402485794799656,
+      "name": "matang.",
+      "mention": "<@817402485794799656>"
+    },
+    "created_at": "2025-12-12T17:57:28.490042",
+    "max_players": 24,
+    "players": [
+      {
+        "id": 817402485794799656,
+        "name": "matang.",
+        "mention": "<@817402485794799656>"
+      }
+    ],
+    "status": "open",
+    "notification_message_id": 1449037432136667176,
+    "display_message_id": 1449037434539999352
+  },
+  {
+    "id": 7,
+    "day": "Saturday",
+    "time": "1PM EST",
+    "created_by": {
+      "id": 817402485794799656,
+      "name": "matang.",
+      "mention": "<@817402485794799656>"
+    },
+    "created_at": "2025-12-12T17:57:33.012512",
+    "max_players": 24,
+    "players": [
+      {
+        "id": 817402485794799656,
+        "name": "matang.",
+        "mention": "<@817402485794799656>"
+      }
+    ],
+    "status": "open",
+    "notification_message_id": 1449037451346710670,
+    "display_message_id": 1449037454236717267
+  }
+]
