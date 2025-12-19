@@ -4192,4 +4192,5 @@ async def on_ready():
 
 # Запуск бота
 if __name__ == "__main__":
-    bot.run('MTQ0NjQ5OTc1MDIyMzU0ODQ0Ng.GWfo1w.ez3wypS1mzya2uz82-aQvH6vhqNQZSHMA7QqM4')
+    bot.run(TOKEN)
+
